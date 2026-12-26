@@ -20,12 +20,18 @@ Evaluate commercial performance and shipping efficiency using a supply chain dat
 - Which shipping methods and regions warrant closer investigation for delivery delays?
 - Where could fulfilment and commercial decisions be improved?
 
+## Working analysis preview
+
+![Original Excel PivotTable summary of sales, customer segments, payment type, order status and shipping performance](screenshots/pivot-analysis.png)
+
+This is a saved working view, not the final interactive dashboard. It shows 65,752 counted order-ID entries in the displayed pivots, rather than the complete 180,519-record source import. The figures should not be treated as full-dataset totals or distinct order counts. The geographic table is labelled as countries but displays regions; this needs correction in the final workbook.
+
 ## Data and privacy
 
 The source schema includes customer identifiers and contact-related fields among its transactional attributes. The raw dataset is intentionally not included. Any future published data extract should exclude identifying and credential-related fields and respect the dataset's sharing terms.
 
 ## Portfolio status
 
-Project scope and methodology are documented here. The final Excel dashboard, SQL scripts, anonymised outputs and dataset-source attribution have not yet been added to this repository. Numerical results should be checked against the original queries and workbook before publication.
+Project scope and methodology are documented here. The original working PivotTable screenshot is included. The final Excel dashboard, SQL scripts, further anonymised outputs and dataset-source attribution have not yet been added to this repository. Numerical results should be checked against the original queries and workbook before publication.
 
 [Back to my GitHub profile](https://github.com/alfiyafidhu)

@@ -1,0 +1,5 @@
+shipping_mode,order_item_quantity,sales,mean_shipping_days
+First Class,16050,1932878.91,2
+Same Day,5672,649369.92,0.48
+Second Class,20893,2390324.06,4.0
+Standard Class,72720,7798100.26,4.0

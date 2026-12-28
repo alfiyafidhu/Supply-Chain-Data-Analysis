@@ -1,0 +1,9 @@
+metric,value
+source_records,180519
+cleaned_rows,65752
+cached_dashboard_sales,12770673.15
+cached_dashboard_profit,1388652.06
+counted_order_id_entries,65752
+quantity,115335
+mean_shipping_days,3.5009
+late_delivery_rate,0.54824188

@@ -1,37 +1,52 @@
 # Supply Chain & Commercial Analytics
 
-**Tools:** Microsoft Excel, Power Query, MySQL
+**Tools:** Excel, Power Query, MySQL  
+**Project type:** Business analytics training case study
 
 ## Objective
 
-Evaluate commercial performance and shipping efficiency using a supply chain dataset containing 180,519 records. The analysis examines sales, profitability, customer segments, geographic markets and late-delivery risk.
+Evaluate sales drivers, profitability, customer segments, geographic performance, order status and shipping efficiency to guide commercial and operational decisions.
 
-## Analytical workflow
+## Workflow
 
-1. Import and validate the source data; check for missing or duplicate records and convert date fields.
-2. Use SQL to summarise sales, order-item quantities and profit, and compare products, categories, segments and regions.
-3. Analyse shipping modes, delivery status and late-delivery risk.
-4. Build an interactive Excel dashboard with PivotTables, charts and slicers to explore performance.
+- Import and inspect the 180,519-record source dataset. Validate dates, missing values and duplicates as part of the SQL workflow.
+- Transform the data in Excel/Power Query and create an analytical view, with a saved cleaned subset of 65,752 rows.
+- Build PivotTables, charts, slicers and a dashboard that summarize commercial and delivery performance.
+- Analyze observed patterns and develop recommendations for fulfillment, inventory and resource allocation.
 
-## Business questions
+## Saved dashboard results
 
-- Which markets, product categories and customer segments drive sales and profit?
-- How does sales performance change over time?
-- Which shipping methods and regions warrant closer investigation for delivery delays?
-- Where could fulfilment and commercial decisions be improved?
+The uploaded workbook contains Raw Data, Cleaned Dataset, EDA, Dashboard and Insights sheets. Its saved dashboard measures describe the cleaned subset, not the full source population.
 
-## Working analysis preview
+| Metric | Saved workbook value |
+| --- | ---: |
+| Source records | 180,519 |
+| Cleaned subset rows | 65,752 |
+| Sales | 12,770,673.15 |
+| Reported profit | 1,388,652.06 |
+| Counted order ID entries | 65,752 |
+| Order item quantity | 115,335 |
+| Mean actual shipping days | 3.50 |
+| Late delivery rate | 54.82% |
 
-![Original Excel PivotTable summary of sales, customer segments, payment type, order status and shipping performance](screenshots/pivot-analysis.png)
+The monthly, customer-segment and shipping aggregates reconcile to saved dashboard sales. The order count is a count of Order ID entries, not independently verified distinct orders. The source currency is not asserted here.
 
-This is a saved working view, not the final interactive dashboard. It shows 65,752 counted order-ID entries in the displayed pivots, rather than the complete 180,519-record source import. The figures should not be treated as full-dataset totals or distinct order counts. The geographic table is labelled as countries but displays regions; this needs correction in the final workbook.
+## Insights and recommendations
 
-## Data and privacy
+- Consumer is the largest customer segment in the saved analysis: 34,119 counted entries and 6.76M recorded sales.
+- Standard Class carries the largest saved shipment quantity (72,720 units); review capacity and delivery reliability.
+- Late delivery is a major operational risk in the subset. Investigate delay patterns by mode and region before changing fulfillment policies.
+- Sales peak in October within the saved month-of-year summary. Because the summary combines months across the source, confirm date coverage before attributing seasonality.
 
-The source schema includes customer identifiers and contact-related fields among its transactional attributes. The raw dataset is intentionally not included. Any future published data extract should exclude identifying and credential-related fields and respect the dataset's sharing terms.
+## Published artifacts
 
-## Portfolio status
+![Original saved PivotTable analysis preview](screenshots/pivot-analysis.png)
 
-Project scope and methodology are documented here. The original working PivotTable screenshot is included. The final Excel dashboard, SQL scripts, further anonymised outputs and dataset-source attribution have not yet been added to this repository. Numerical results should be checked against the original queries and workbook before publication.
+- [Saved dashboard KPIs](aggregate/kpis.csv)
+- [Month-of-year sales and profit](aggregate/monthly.csv)
+- [Customer segment totals](aggregate/segment.csv)
+- [Shipping performance](aggregate/shipping.csv)
 
-[Back to my GitHub profile](https://github.com/alfiyafidhu)
+The CSVs contain aggregate values extracted from the supplied final workbook. The source workbook and row-level data contain sensitive customer attributes and are intentionally not redistributed. The original MySQL query scripts, full-dataset reconciliations and dataset attribution remain pending. The existing preview labels a geographic pivot as countries when its rows are regions; the README uses the correct distinction.
+
+[Professional profile](https://github.com/alfiyafidhu) · [Excel portfolio](https://github.com/alfiyafidhu/Excel-Data-Analytics)

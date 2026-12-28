@@ -46,7 +46,8 @@ The monthly, customer-segment and shipping aggregates reconcile to saved dashboa
 - [Month-of-year sales and profit](aggregate/monthly.csv)
 - [Customer segment totals](aggregate/segment.csv)
 - [Shipping performance](aggregate/shipping.csv)
+- [MySQL project scripts](sql/README.md)
 
-The CSVs contain aggregate values extracted from the supplied final workbook. The source workbook and row-level data contain sensitive customer attributes and are intentionally not redistributed. The original MySQL query scripts, full-dataset reconciliations and dataset attribution remain pending. The existing preview labels a geographic pivot as countries when its rows are regions; the README uses the correct distinction.
+The CSVs contain aggregate values extracted from the supplied final workbook. The source workbook and row-level data contain sensitive customer attributes and are intentionally not redistributed. Privacy-safe excerpts of the original MySQL scripts are included; the original import log confirms 180,519 records imported, with no deleted or skipped rows and no warnings. The scripts have not been rerun against the full source in MySQL here; full-dataset analytical reconciliation and dataset attribution remain pending. The existing preview labels a geographic pivot as countries when its rows are regions; the README uses the correct distinction.
 
 [Professional profile](https://github.com/alfiyafidhu) · [Excel portfolio](https://github.com/alfiyafidhu/Excel-Data-Analytics)
